@@ -106,3 +106,4 @@ console.log("Day-69");
 console.log("Day-70");
 console.log("Day-71");
 console.log("Day-72");
+console.log("Day-73");
